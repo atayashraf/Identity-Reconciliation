@@ -1,0 +1,18 @@
+node_modules
+# Keep environment variables out of version control
+.env
+
+/src/generated/prisma
+
+# Build output
+dist/
+
+# SQLite database
+*.db
+*.db-journal
+
+# Prisma config compiled artifacts
+prisma.config.js
+prisma.config.js.map
+prisma.config.d.ts
+prisma.config.d.ts.map
